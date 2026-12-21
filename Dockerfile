@@ -1,4 +1,4 @@
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 # Installs latest Chromium package.
 RUN apk upgrade --no-cache --available \
